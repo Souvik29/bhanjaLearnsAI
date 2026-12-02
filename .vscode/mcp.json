@@ -1,0 +1,10 @@
+"mcp.servers": {
+  "time": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-time-server"
+    ]
+  }
+}
